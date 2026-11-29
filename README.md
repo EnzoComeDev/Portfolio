@@ -12,7 +12,7 @@ Le joueur doit survivre le plus longtemps possible sur une route infinie génér
 
 Objectif :  
 - Apprendre la **génération procédurale** et la gestion des objets via **pooling**  
-- Maîtriser la **physique de Unity** et les interactions permettant aux de modifier le jeu en temps réel (spawn d’obstacles, boosts, véhicules…)  
+- Maîtriser la **physique de Unity** et les interactions permettant de modifier le jeu en temps réel (spawn d’obstacles, boosts, véhicules…)  
 - Développer un système d’**amélioration du véhicule**
 
 ### 2. **Projet Turtl**
