@@ -1,6 +1,6 @@
 # Portfolio - Enzo Côme
 
-Étudiant en **M1 Informatique** à l'Université d'Angers, je partage ici mes projets réalisés dans le cadre de mes études et de compétitions informatiques. Chaque projet m'a permis de découvrir de nouvelles technologies et d'améliorer mes compétences en programmation et conception.
+Étudiant en **M1 Informatique** à l'Université d'Angers, je partage ici mes projets réalisés dans le cadre de mes études en informatique. Chaque projet m'a permis de découvrir de nouvelles technologies et d'améliorer mes compétences en programmation et conception.
 
 ---
 
