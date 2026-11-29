@@ -12,9 +12,8 @@ Le joueur doit survivre le plus longtemps possible sur une route infinie génér
 
 Objectif :  
 - Apprendre la **génération procédurale** et la gestion des objets via **pooling**  
-- Maîtriser la **physique de voiture** et les interactions **en direct avec TikTok**, permettant aux viewers de modifier le jeu en temps réel (spawn d’obstacles, boosts, véhicules…)  
-- Développer un système d’**amélioration du véhicule**, de **skin** et de **statistiques du joueur**
-
+- Maîtriser la **physique de UNity** et les interactions permettant aux de modifier le jeu en temps réel (spawn d’obstacles, boosts, véhicules…)  
+- Développer un système d’**amélioration du véhicule**
 
 ### 2. **Projet Turtl**
 Un interpréteur de langage développé en **C/C++** avec **Bison et Flex**, permettant de gérer le déplacement d'une tortue dans une interface graphique.  
